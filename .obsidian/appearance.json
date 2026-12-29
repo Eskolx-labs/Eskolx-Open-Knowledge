@@ -8,5 +8,6 @@
   "nativeMenus": false,
   "enabledCssSnippets": [
     "eskolx"
-  ]
+  ],
+  "showRibbon": true
 }
